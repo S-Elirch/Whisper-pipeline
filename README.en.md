@@ -43,21 +43,33 @@ flowchart LR
 
 Once an AI app such as Claude or Codex is connected over MCP (see [Connecting an AI](docs/接入AI.md)), it edits the same script you see: the page header shows that it is editing, changes appear on the page immediately, and every step can be undone. The three examples below use the built-in guide script, so you can try them yourself.
 
-**One line:** "Change line 12 so it circles from back-left to the right ear, slowly."
+### 1. One line
 
-![The agent changes line 12 to circle from back-left to the right ear](docs/images/agent-one-line.webp)
+"Change line 12 so it circles from back-left to the right ear, slowly."
+
+<p align="center">
+  <img src="docs/images/agent-one-line.webp" width="600" alt="The agent changes line 12 to circle from back-left to the right ear">
+</p>
 
 Just say "line 12": the numbers it sees match the page.
 
-**The whole script:** "Stage the whole script with the mood of 'late at night in a library, she leans in and whispers'." (sped up)
+### 2. The whole script
 
-![The agent stages the whole script line by line, adjusting room amount and EQ](docs/images/agent-whole-script.webp)
+"Stage the whole script with the mood of 'late at night in a library, she leans in and whispers'." (sped up)
+
+<p align="center">
+  <img src="docs/images/agent-whole-script.webp" width="600" alt="The agent stages the whole script line by line, adjusting room amount and EQ">
+</p>
 
 You can also start from the text alone: before the audio exists, have it lay out empty slots and design the movement; once the audio is generated, have it put the audio in and adjust the movement to the real phrasing.
 
-**When it isn't sure:** "I can't decide how fast line 17 should circle—make two versions for me to hear."
+### 3. When it isn't sure
 
-![The agent renders versions A and B and a person picks one on the page](docs/images/agent-ab.webp)
+"I can't decide how fast line 17 should circle—make two versions for me to hear."
+
+<p align="center">
+  <img src="docs/images/agent-ab.webp" width="600" alt="The agent renders versions A and B and a person picks one on the page">
+</p>
 
 It can't hear. Where it isn't sure, it renders one version of each option, puts them on the A / B player and asks you to choose on the page. Starring versions, comping on the Compare & Comp page, and renaming or deleting files are yours to do on the page. The full list of what it can and can't do, with the tools, is in [Connecting an AI · What the AI can and can't do](docs/接入AI.md#7-能做什么不能做什么).
 
