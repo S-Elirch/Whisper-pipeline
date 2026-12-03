@@ -9,7 +9,12 @@ Windows 10 / 11 · 本机运行 · AGPL-3.0
 > [!IMPORTANT]
 > 请戴耳机，并关掉耳机或系统的「空间音频」和头部追踪（见[使用说明](docs/使用说明.md)开头）。贴耳的句子会比较响，第一次听请先把音量调低。
 
-[观看有声演示（MP4）](docs/images/readme_demo_audio_card.mp4)
+
+
+https://github.com/user-attachments/assets/bddbfd2a-282f-4a9d-9ff5-c0086de84d02
+
+
+
 
 演示里有两句：第 1 句从右边经过身后走到左边，第 2 句从左边经过身后来到右耳边。声音由 Irodori-TTS 合成，不是真人的声音。
 
