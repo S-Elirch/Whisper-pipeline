@@ -9,7 +9,7 @@ Windows 10 / 11 · 本机运行 · AGPL-3.0
 > [!IMPORTANT]
 > 请戴耳机，并关掉耳机或系统的「空间音频」和头部追踪（见[使用说明](docs/使用说明.md)开头）。贴耳的句子会比较响，第一次听请先把音量调低。
 
-<!-- 演示视频：在 GitHub 网页上编辑这个文件，把 readme_demo_audio_card.mp4 拖到这一行，替换这条注释 -->
+[观看有声演示（MP4）](docs/images/readme_demo_audio_card.mp4)
 
 演示里有两句：第 1 句从右边经过身后走到左边，第 2 句从左边经过身后来到右耳边。声音由 Irodori-TTS 合成，不是真人的声音。
 
@@ -39,7 +39,7 @@ flowchart LR
 
 ### 1. 改一句
 
-：「把第 12 句改成从左后方绕到右耳，慢一点」
+「把第 12 句改成从左后方绕到右耳，慢一点」
 
 <p align="center">
   <img src="docs/images/agent-one-line.webp" width="600" alt="Agent 把第 12 句改成从左后方绕到右耳">
@@ -49,7 +49,7 @@ flowchart LR
 
 ### 2. 设计整段
 
-：「按『深夜图书馆里，她凑在耳边说悄悄话』的氛围，设计整段走位」（动图已加速）
+「按『深夜图书馆里，她凑在耳边说悄悄话』的氛围，设计整段走位」（动图已加速）
 
 <p align="center">
   <img src="docs/images/agent-whole-script.webp" width="600" alt="Agent 逐句设计整段走位，并调整空间量和 EQ">
@@ -59,7 +59,7 @@ flowchart LR
 
 ### 3. 拿不准时让你选
 
-：「第 17 句的绕圈拿不准快慢，做两版给我听」
+「第 17 句的绕圈拿不准快慢，做两版给我听」
 
 <p align="center">
   <img src="docs/images/agent-ab.webp" width="600" alt="Agent 做出 A / B 两个版本，在网页上由人来选">

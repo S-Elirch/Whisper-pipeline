@@ -13,7 +13,7 @@ Windows 10 / 11 · Runs locally · AGPL-3.0
 > [!IMPORTANT]
 > Please use headphones, and turn off any "Spatial Audio" or head tracking on your headphones or OS (see the beginning of the [User Guide](docs/使用说明.md)). Lines placed right at the ear can be loud, so start with the volume turned down.
 
-<!-- Demo video: edit this file on GitHub and drag readme_demo_audio_card.mp4 onto this line to replace this comment -->
+[Watch the demo with sound (MP4)](docs/images/readme_demo_audio_card.mp4)
 
 The demo has two lines: the first moves from the right, behind the head, to the left; the second moves from the left, behind the head, to the right ear. The voice is synthesized with Irodori-TTS and is not a real person's voice.
 
