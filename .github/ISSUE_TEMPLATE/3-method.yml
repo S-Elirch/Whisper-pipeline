@@ -1,0 +1,50 @@
+name: 做法或声学上的纠正 / Method or acoustics correction
+description: 渲染、插值、响度等做法有错误，或有更好的做法 / Something in rendering, interpolation, loudness etc. is wrong or could be done better
+title: "[做法] "
+labels: [method]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        我不是声学专业，很欢迎指正。请附上依据，方便我核对。描述思路就够了，不需要代码。
+        I'm not an acoustics specialist, so corrections are welcome. Please include a source so I can check it. Describing the idea is enough; no code needed.
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及的部分 / Area
+      multiple: true
+      options:
+        - HRTF 插值 / HRTF interpolation
+        - 近场与距离 / Near field & distance
+        - 房间尾声 / Room tail
+        - 音色 EQ / Tone EQ
+        - 响度 / Loudness
+        - 导出 / Export
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪里有问题 / What's wrong
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据 / Source
+      description: 论文、数据集或标准的链接 / Links to papers, datasets or standards
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议的做法 / Suggested approach
+  - type: dropdown
+    id: audible
+    attributes:
+      label: 改了之后听得出差别吗 / Would the difference be audible?
+      options:
+        - 听得出 / Yes
+        - 不确定 / Not sure
+        - 主要是理论上的 / Mostly theoretical

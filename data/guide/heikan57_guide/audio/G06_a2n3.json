@@ -1,0 +1,22 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a2n3",
+  "text_id": "G06",
+  "text": "👂ちょっと、待っていてくださいね。",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。今は立ち上がりながら、軽く声をかける。息まじりの小声で、母音に少しだけ声の響きが残る。",
+  "ref_wavs": [
+    "whisper_pick_a_g18_2001.wav"
+  ],
+  "no_ref": false,
+  "seed": 9603,
+  "used_seed": 9603,
+  "num_steps": 40,
+  "cfg_text": 3.0,
+  "cfg_caption": 4.0,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 3.92,
+  "sample_rate": 48000
+}

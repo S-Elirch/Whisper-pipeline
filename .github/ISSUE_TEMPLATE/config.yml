@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用说明 / User guide (Chinese)
+    url: https://github.com/S-Elirch/Whisper-pipeline/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md
+    about: 全部功能和操作 / All features and how to use them
+  - name: 常见问题 / FAQ
+    url: https://github.com/S-Elirch/Whisper-pipeline/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md#14-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98
+    about: 启动和使用中的常见问题 / Common problems when starting and using the tool

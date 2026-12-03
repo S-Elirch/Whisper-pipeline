@@ -1,0 +1,22 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a1v3",
+  "text_id": "G01",
+  "text": "……鍵、閉めてきました。",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。普通の話し声で、落ち着いて静かに話している。",
+  "ref_wavs": [
+    "voice_pick_a.wav"
+  ],
+  "no_ref": false,
+  "seed": 9503,
+  "used_seed": 9503,
+  "num_steps": 40,
+  "cfg_text": 3.0,
+  "cfg_caption": 4.0,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 2.44,
+  "sample_rate": 48000
+}

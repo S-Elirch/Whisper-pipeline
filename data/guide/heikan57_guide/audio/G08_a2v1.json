@@ -1,0 +1,22 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a2v1",
+  "text_id": "G08",
+  "text": "ありました！",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。本を見つけた瞬間、離れた相手に届く声で短く知らせる。うれしさが一瞬だけ声に出る。",
+  "ref_wavs": [
+    "voice_pick_a.wav"
+  ],
+  "no_ref": false,
+  "seed": 9501,
+  "used_seed": 9501,
+  "num_steps": 40,
+  "cfg_text": 3.0,
+  "cfg_caption": 4.0,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 1.0,
+  "sample_rate": 48000
+}

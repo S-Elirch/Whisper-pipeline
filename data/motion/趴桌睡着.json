@@ -1,0 +1,150 @@
+{
+  "format": "whisper-pipeline/motion",
+  "version": 2,
+  "title": "示例剧本（短）：夜间小憩的悄悄话",
+  "note": "示例剧本（写作格式 v2）：只有台词和走位，载入后是 6 句空位。音频文件名以 match 开头（如 L1_a.wav），拖进来会按名字对上；拖到某一句上就是放进那一句。gap = 上一句说完到这一句开口的空闲（秒），留给走动、俯身、盖上衣这些动作。",
+  "listener": {
+    "pose": "face_down"
+  },
+  "clips": [
+    {
+      "match": "L1",
+      "label": "走近",
+      "text": "……あら。眠ってしまわれたのですね。",
+      "keys": [
+        {
+          "at": "start",
+          "where": "behind",
+          "height": "above",
+          "dist": "far"
+        },
+        {
+          "at": "end",
+          "where": "left-behind",
+          "height": "above",
+          "dist": "arm",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "L2",
+      "label": "绕到右侧",
+      "text": "今日も遅くまで……お疲れさまでございました。",
+      "gap": 1.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-behind",
+          "height": "above",
+          "dist": "arm"
+        },
+        {
+          "at": "50%",
+          "where": "behind",
+          "height": "above",
+          "dist": "arm"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "above",
+          "dist": "near"
+        }
+      ]
+    },
+    {
+      "match": "L3",
+      "label": "俯身",
+      "text": "起こさないように……少しだけ、おそばに。",
+      "gap": 1.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "above",
+          "dist": "near",
+          "ease": "out"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "el": 15,
+          "dist": 0.3
+        }
+      ]
+    },
+    {
+      "match": "L4",
+      "label": "贴耳",
+      "text": "ふふっ……寝顔、はじめて拝見しました。",
+      "gap": 0.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "el": 15,
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "el": 15,
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 6,
+        "period": 2.5,
+        "dist_cm": 2
+      }
+    },
+    {
+      "match": "L5",
+      "label": "绕到背后",
+      "text": "風邪をひかないように……上着、かけておきますね。",
+      "gap": 1.5,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "el": 15,
+          "dist": 0.3
+        },
+        {
+          "at": "50%",
+          "where": "right-behind",
+          "height": "above",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "behind",
+          "height": "above",
+          "dist": 0.5
+        }
+      ]
+    },
+    {
+      "match": "L6",
+      "label": "离开",
+      "text": "おやすみなさいませ。……また、明日。",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "behind",
+          "height": "above",
+          "dist": 0.5,
+          "ease": "in"
+        },
+        {
+          "at": "end",
+          "where": "left-behind",
+          "height": "above",
+          "dist": "far"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2792 @@
+{
+  "format": "whisper-pipeline/motion",
+  "version": 2,
+  "title": "示例剧本（长）：折叠在耳边的房间",
+  "note": "示例剧本（写作格式 v2），引导剧本那个故事的完整版。共 117 句，只有台词和走位，载入后是空位；音频文件名以 match 开头（如 P001_a.wav），拖进来会按名字对上。聆听者坐在桌前（upright）；管理员大部分时间坐在右边，取书时走到身后书架，验算时俯身到正前下方的桌面，最后经身后移到左耳并离开。注意：57 = 3 × 19 不是素数，剧情讲的就是这个『Grothendieck 素数』的典故。",
+  "listener": {
+    "pose": "upright"
+  },
+  "clips": [
+    {
+      "match": "P001",
+      "label": "锁好门，从左后方书架间走回来",
+      "text": "……鍵、閉めてきました。",
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "far"
+        },
+        {
+          "at": "end",
+          "where": "left-front",
+          "height": "level",
+          "dist": "arm",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P002",
+      "label": "走到正前",
+      "text": "もう、誰も来ませんね。",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-front",
+          "height": "level",
+          "dist": "arm"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": "level",
+          "dist": "near",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P003",
+      "label": "绕到右边坐下",
+      "text": "となり、いいですか？",
+      "gap": 1.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P004",
+      "label": "在右边坐定",
+      "text": "……ありがとうございます。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P005",
+      "label": "在右边坐定",
+      "text": "静かですね。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P006",
+      "label": "在右边坐定",
+      "text": "昼間とは、まるで別の場所みたい。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P007",
+      "label": "在右边坐定",
+      "text": "外も、もう真っ暗です。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P008",
+      "label": "在右边坐定",
+      "text": "本たちも、眠っているみたいです。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P009",
+      "label": "在右边坐定",
+      "text": "……少しだけ、お話ししてもいいですか？",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P010",
+      "label": "在右边坐定",
+      "text": "今日、ずっと考えていたことがあって。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P011",
+      "label": "在右边坐定",
+      "text": "数のお話なんです。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P012",
+      "label": "稍微靠近",
+      "text": "……退屈だったら、眠ってくださいね。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P013",
+      "label": "稍微靠近",
+      "text": "ふふ。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P014",
+      "label": "讲素数",
+      "text": "素数って、覚えていますか？",
+      "gap": 2.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P015",
+      "label": "讲素数",
+      "text": "一と、自分自身でしか……",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P016",
+      "label": "讲素数",
+      "text": "割り切れない数のことです。",
+      "gap": 1.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P017",
+      "label": "讲素数",
+      "text": "二。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P018",
+      "label": "讲素数",
+      "text": "三。",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P019",
+      "label": "讲素数",
+      "text": "五。",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P020",
+      "label": "讲素数",
+      "text": "七。",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P021",
+      "label": "讲素数",
+      "text": "十一。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P022",
+      "label": "讲素数",
+      "text": "十三。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P023",
+      "label": "讲素数",
+      "text": "……ひとつずつ、数えていくと。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P024",
+      "label": "讲素数",
+      "text": "少しずつ、間があいていくんです。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P025",
+      "label": "讲素数",
+      "text": "本棚の、空いた場所みたいに。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P026",
+      "label": "讲素数",
+      "text": "百までに、二十五個あるんですよ。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P027",
+      "label": "讲素数",
+      "text": "数えたこと、ありますか？",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P028",
+      "label": "讲素数",
+      "text": "わたし、素数が好きなんです。",
+      "gap": 3.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P029",
+      "label": "讲素数",
+      "text": "誰にも、分けられない数。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P030",
+      "label": "讲素数",
+      "text": "……なんだか、ひとりぼっちで。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P031",
+      "label": "讲素数",
+      "text": "でも、凛としていて。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P032",
+      "label": "提出 57",
+      "text": "じゃあ……",
+      "gap": 3.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P033",
+      "label": "提出 57",
+      "text": "五十七は、どうでしょう。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P034",
+      "label": "提出 57",
+      "text": "素数だと、思いますか？",
+      "gap": 1.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P035",
+      "label": "提出 57",
+      "text": "……ゆっくり、考えてみてください。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P036",
+      "label": "提出 57",
+      "text": "急がなくて、いいですよ。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P037",
+      "label": "提出 57",
+      "text": "五十七。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P038",
+      "label": "提出 57",
+      "text": "偶数じゃ、ありません。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P039",
+      "label": "提出 57",
+      "text": "五でも、終わっていません。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P040",
+      "label": "提出 57",
+      "text": "……なんだか、素数っぽいですよね。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P041",
+      "label": "提出 57",
+      "text": "実は、こんなお話があるんです。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P042",
+      "label": "起身",
+      "text": "ちょっと、待っていてくださいね。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "above",
+          "dist": "near",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P043",
+      "label": "走向身后的书架",
+      "text": "あの本、取ってきます。",
+      "gap": 1.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "above",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right-behind",
+          "height": "level",
+          "dist": "far",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P044",
+      "label": "在身后书架前找书",
+      "text": "……ええと。",
+      "gap": 4.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-behind",
+          "height": "level",
+          "dist": "far"
+        },
+        {
+          "at": "end",
+          "where": "behind",
+          "height": "level",
+          "dist": "far",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P045",
+      "label": "沿书架往左后",
+      "text": "たしか、このあたりに……",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "behind",
+          "height": "level",
+          "dist": "far"
+        },
+        {
+          "at": "end",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "far",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P046",
+      "label": "找到了",
+      "text": "……ありました。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "far"
+        },
+        {
+          "at": "end",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "far"
+        }
+      ]
+    },
+    {
+      "match": "P047",
+      "label": "经身后回到右边",
+      "text": "お待たせしました。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "far"
+        },
+        {
+          "at": "50%",
+          "where": "behind",
+          "height": "level",
+          "dist": "arm"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "above",
+          "dist": "near",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P048",
+      "label": "坐回右边",
+      "text": "よいしょ。",
+      "gap": 1.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "above",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P049",
+      "label": "讲 Grothendieck",
+      "text": "昔、とても有名な数学者がいました。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P050",
+      "label": "讲 Grothendieck",
+      "text": "グロタンディークという人です。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P051",
+      "label": "讲 Grothendieck",
+      "text": "数学の形を、根っこから変えた人。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P052",
+      "label": "讲 Grothendieck",
+      "text": "いつも、とても遠くを見ている人で。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P053",
+      "label": "讲 Grothendieck",
+      "text": "具体的な数には、あまり興味がなかったそうです。",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P054",
+      "label": "讲 Grothendieck",
+      "text": "ある日、講演のあとで。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P055",
+      "label": "讲 Grothendieck",
+      "text": "誰かが、こう頼んだそうです。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P056",
+      "label": "讲 Grothendieck",
+      "text": "具体的な素数を、ひとつ挙げてください、って。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P057",
+      "label": "讲 Grothendieck",
+      "text": "すると、彼は答えました。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P058",
+      "label": "压低声音，靠近",
+      "text": "……では、五十七で。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P059",
+      "label": "压低声音，靠近",
+      "text": "ふふ。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P060",
+      "label": "压低声音，靠近",
+      "text": "それから、五十七は。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P061",
+      "label": "压低声音，靠近",
+      "text": "グロタンディーク素数、と呼ばれています。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P062",
+      "label": "压低声音，靠近",
+      "text": "……どうしてだと、思いますか？",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P063",
+      "label": "俯身到桌面，在纸上写",
+      "text": "一緒に、確かめてみましょうか。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right-front",
+          "height": -25,
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P064",
+      "label": "移到正前下方（桌上）",
+      "text": "紙に、書いてみますね。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P065",
+      "label": "移到正前下方（桌上）",
+      "text": "五十七。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P066",
+      "label": "移到正前下方（桌上）",
+      "text": "まず、それぞれの数字を足します。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P067",
+      "label": "移到正前下方（桌上）",
+      "text": "五と、七で。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P068",
+      "label": "移到正前下方（桌上）",
+      "text": "十二。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P069",
+      "label": "移到正前下方（桌上）",
+      "text": "十二は、三で割り切れますね。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P070",
+      "label": "移到正前下方（桌上）",
+      "text": "そういう数は……",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P071",
+      "label": "移到正前下方（桌上）",
+      "text": "元の数も、三で割り切れるんです。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P072",
+      "label": "移到正前下方（桌上）",
+      "text": "……三で、割ってみます。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P073",
+      "label": "移到正前下方（桌上）",
+      "text": "五十七、割る三は。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P074",
+      "label": "移到正前下方（桌上）",
+      "text": "十九。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P075",
+      "label": "移到正前下方（桌上）",
+      "text": "三かける十九で、五十七。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P076",
+      "label": "移到正前下方（桌上）",
+      "text": "……素数じゃ、ありませんでした。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        }
+      ]
+    },
+    {
+      "match": "P077",
+      "label": "抬起头，回到右边",
+      "text": "ふふっ。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "front",
+          "height": -25,
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P078",
+      "label": "抬起头，回到右边",
+      "text": "世界でいちばん、数に詳しい人が。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P079",
+      "label": "抬起头，回到右边",
+      "text": "うっかり、間違えたんです。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P080",
+      "label": "抬起头，回到右边",
+      "text": "……でも、わたし。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P081",
+      "label": "抬起头，回到右边",
+      "text": "このお話が、とても好きなんです。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P082",
+      "label": "抬起头，回到右边",
+      "text": "彼にとって、数は……",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P083",
+      "label": "抬起头，回到右边",
+      "text": "ひとつひとつの、例じゃなくて。",
+      "gap": 1.8,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P084",
+      "label": "抬起头，回到右边",
+      "text": "遠くに見える、景色だったのかもしれません。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P085",
+      "label": "抬起头，回到右边",
+      "text": "だから、目の前の五十七は。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P086",
+      "label": "抬起头，回到右边",
+      "text": "ちょっとだけ、ぼやけていた。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P087",
+      "label": "抬起头，回到右边",
+      "text": "九十一も、そうなんですよ。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P088",
+      "label": "抬起头，回到右边",
+      "text": "七かける、十三。",
+      "gap": 2.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P089",
+      "label": "抬起头，回到右边",
+      "text": "素数のふりが、上手な数。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P090",
+      "label": "贴到右耳边",
+      "text": "……間違えても、いいんですよ。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P091",
+      "label": "贴到右耳边",
+      "text": "夜の図書館では、誰も見ていませんから。",
+      "gap": 2.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P092",
+      "label": "贴到右耳边",
+      "text": "ふふ。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P093",
+      "label": "贴到右耳边",
+      "text": "五十七は、素数じゃない。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P094",
+      "label": "贴到右耳边",
+      "text": "それでも、素数と呼ばれている。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P095",
+      "label": "贴到右耳边",
+      "text": "なんだか、少しうらやましいです。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P096",
+      "label": "贴到右耳边",
+      "text": "間違いごと、覚えていてもらえるなんて。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P097",
+      "label": "贴到右耳边",
+      "text": "……あなたは、どう思いますか？",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P098",
+      "label": "贴到右耳边",
+      "text": "答えなくて、大丈夫です。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P099",
+      "label": "贴到右耳边",
+      "text": "……あ、眠くなってきました？",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P100",
+      "label": "贴到右耳边",
+      "text": "いいですよ。",
+      "gap": 2.2,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P101",
+      "label": "贴到右耳边",
+      "text": "このまま、目を閉じていてください。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P102",
+      "label": "慢慢数素数",
+      "text": "素数を、数えますね。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P103",
+      "label": "慢慢数素数",
+      "text": "ゆっくり、ゆっくり。",
+      "gap": 2.4,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P104",
+      "label": "经身后慢慢移到左耳",
+      "text": "二。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "right-behind",
+          "height": "level",
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P105",
+      "label": "经身后慢慢移到左耳",
+      "text": "三。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-behind",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "right-behind",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P106",
+      "label": "经身后慢慢移到左耳",
+      "text": "五。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "right-behind",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "behind",
+          "height": "level",
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P107",
+      "label": "经身后慢慢移到左耳",
+      "text": "七。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "behind",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "behind",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P108",
+      "label": "经身后慢慢移到左耳",
+      "text": "十一。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "behind",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "close",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P109",
+      "label": "经身后慢慢移到左耳",
+      "text": "十三。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "close"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P110",
+      "label": "经身后慢慢移到左耳",
+      "text": "十七。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "close"
+        },
+        {
+          "at": "end",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P111",
+      "label": "经身后慢慢移到左耳",
+      "text": "十九。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P112",
+      "label": "贴左耳",
+      "text": "……五十七は、数えません。",
+      "gap": 4.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P113",
+      "label": "贴左耳",
+      "text": "ふふ、内緒の素数ですから。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P114",
+      "label": "贴左耳",
+      "text": "今夜は、ここまで。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        }
+      ],
+      "sway": {
+        "deg": 3,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P115",
+      "label": "起身，留一盏灯",
+      "text": "灯り、ひとつだけ残しておきますね。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left-ear",
+          "height": "level",
+          "dist": "ear"
+        },
+        {
+          "at": "end",
+          "where": "left",
+          "height": "above",
+          "dist": "near",
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "match": "P116",
+      "label": "站着道晚安",
+      "text": "おやすみなさい。",
+      "gap": 3.0,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left",
+          "height": "above",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "left",
+          "height": "above",
+          "dist": "near"
+        }
+      ],
+      "sway": {
+        "deg": 4,
+        "period": 3.5,
+        "dist_cm": 1
+      }
+    },
+    {
+      "match": "P117",
+      "label": "往左后方走远",
+      "text": "……また、明日。",
+      "gap": 3.6,
+      "keys": [
+        {
+          "at": "start",
+          "where": "left",
+          "height": "above",
+          "dist": "near"
+        },
+        {
+          "at": "end",
+          "where": "left-behind",
+          "height": "level",
+          "dist": "far",
+          "ease": "out"
+        }
+      ]
+    }
+  ]
+}

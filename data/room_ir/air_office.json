@@ -1,0 +1,20 @@
+{
+  "name": "air_office",
+  "source": {
+    "file": [
+      "air_binaural_office_1_1_1.mat",
+      "air_binaural_office_0_1_1.mat"
+    ],
+    "source_dist_m": 1.0
+  },
+  "az_project": 0.0,
+  "sr": 48000,
+  "length_s": 0.434,
+  "cut_ms": 2.5,
+  "T30_s": 0.528,
+  "T20_s": 0.454,
+  "EDT_s": 0.092,
+  "DRR_dB": 8.3,
+  "tail_over_direct_dB": -8.3,
+  "preset": "air"
+}

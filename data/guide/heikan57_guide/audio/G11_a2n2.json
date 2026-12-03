@@ -1,0 +1,22 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a2n2",
+  "text_id": "G11",
+  "text": "👂具体的な素数を、ひとつ挙げてください、って頼まれて。",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。今は息まじりの小声で、会話の続きをそのまま伝えるように話す。返事の前で一拍置く。",
+  "ref_wavs": [
+    "whisper_pick_a_g18_2001.wav"
+  ],
+  "no_ref": false,
+  "seed": 9602,
+  "used_seed": 9602,
+  "num_steps": 40,
+  "cfg_text": 3.0,
+  "cfg_caption": 4.0,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 6.12,
+  "sample_rate": 48000
+}

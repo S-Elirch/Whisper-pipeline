@@ -1,0 +1,10 @@
+来源：Aachen Impulse Response (AIR) Database v1.4，RWTH Aachen University, IKS。
+  https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/
+引用：M. Jeub, M. Schäfer, P. Vary, "A Binaural Room Impulse Response Database for the Evaluation of
+  Dereverberation Algorithms", Proc. International Conference on Digital Signal Processing (DSP), 2009.
+测量：人工头（型号见数据集说明）。
+许可：MIT。再分发时须附上数据集压缩包里的 MIT 许可全文（放在同目录 LICENSE_AIR.txt）。
+
+使用的文件：air_binaural_office_1_1_1.mat, air_binaural_office_0_1_1.mat
+本项目的改动：只取一个头部朝向；直达声起点后 2.5 ms 以内置零（直达声改由 HRTF 库渲染）；按噪声底截断并淡出；重采样到 48 kHz；电平按直达声能量归一。
+数据按原许可提供，原作者与本项目都不对数据作任何保证。

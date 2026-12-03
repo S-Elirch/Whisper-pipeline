@@ -1,0 +1,14 @@
+[project]
+name = "whisper-pipeline"
+version = "0.3.0"
+description = "本地网页工具：给 TTS 生成的耳语台词做双耳空间化（HRTF），按剧本编排、试听和导出"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "soundfile>=0.12",
+]
+
+[tool.uv]
+# 只是脚本集合，不打包
+package = false

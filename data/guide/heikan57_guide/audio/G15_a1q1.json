@@ -1,0 +1,22 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a1q1",
+  "text_id": "G15",
+  "text": "👂……素数じゃ、ありませんでした。",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。今は耳元で、ほとんど息だけのささやき声。くすっと笑いをこらえながら話している。",
+  "ref_wavs": [
+    "whisper_pick_a_g18_2001.wav"
+  ],
+  "no_ref": false,
+  "seed": 9701,
+  "used_seed": 9701,
+  "num_steps": 40,
+  "cfg_text": 3.0,
+  "cfg_caption": 4.0,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 3.68,
+  "sample_rate": 48000
+}

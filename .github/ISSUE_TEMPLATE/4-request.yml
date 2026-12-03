@@ -1,0 +1,32 @@
+name: 想要的用法 / Use case
+description: 描述你的场景，不用写怎么实现 / Describe your situation, not the implementation
+title: "[用法] "
+labels: [request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这个工具只负责摆位置、走位、响度和导出；生成语音和混音交给其他工具。超出这个范围的需求多半不会做，范围内的也不一定会做。
+        This tool only handles placement, motion, loudness and export; speech generation and mixing are left to other tools. Requests outside that scope will most likely be declined, and requests within it may not be done either.
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你在做什么 / What you're making
+    validations:
+      required: true
+  - type: textarea
+    id: blocker
+    attributes:
+      label: 卡在哪里 / Where you're stuck
+    validations:
+      required: true
+  - type: textarea
+    id: wanted
+    attributes:
+      label: 想要的结果 / The result you want
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: 现在的替代办法 / Current workaround

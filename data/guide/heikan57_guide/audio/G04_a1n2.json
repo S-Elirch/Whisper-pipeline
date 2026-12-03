@@ -1,0 +1,22 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a1n2",
+  "text_id": "G04",
+  "text": "👂静かですね。",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。今は息の多いささやき声で、ゆったりと静かに話している。",
+  "ref_wavs": [
+    "whisper_pick_a_g18_2001.wav"
+  ],
+  "no_ref": false,
+  "seed": 9602,
+  "used_seed": 9602,
+  "num_steps": 40,
+  "cfg_text": 3.0,
+  "cfg_caption": 4.0,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 2.2,
+  "sample_rate": 48000
+}

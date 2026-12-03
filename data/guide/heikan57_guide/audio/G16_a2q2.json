@@ -1,0 +1,22 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a2q2",
+  "text_id": "G16",
+  "text": "👂間違えても、いいんですよ。",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。今はごく小さな息まじりの声で、母音にかすかな響きが残る。相手を安心させるように、さらりと言う。",
+  "ref_wavs": [
+    "whisper_pick_a_g18_2001.wav"
+  ],
+  "no_ref": false,
+  "seed": 9702,
+  "used_seed": 9702,
+  "num_steps": 40,
+  "cfg_text": 3.0,
+  "cfg_caption": 4.0,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 3.8,
+  "sample_rate": 48000
+}

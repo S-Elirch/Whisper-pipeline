@@ -1,0 +1,21 @@
+{
+  "kind": "gen",
+  "checkpoint": "Irodori-TTS v4 Large",
+  "voice": "a1q1",
+  "text_id": "G18",
+  "text": "👂……五十七は、数えません。内緒の素数ですから。",
+  "caption": "落ち着いた雰囲気の若い女性。少し低めで柔らかく、澄んだ声。今は耳元で、息の多いささやき声で、静かに話している。",
+  "ref_wavs": [],
+  "no_ref": true,
+  "seed": 2001,
+  "used_seed": 2001,
+  "num_steps": 40,
+  "cfg_text": 3,
+  "cfg_caption": 4,
+  "cfg_speaker": 5.0,
+  "cfg_min_t": 0.5,
+  "precision": "fp32",
+  "seconds": 6.24,
+  "sample_rate": 48000,
+  "source_sample": "G18_identity_default_2001"
+}

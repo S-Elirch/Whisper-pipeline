@@ -1,0 +1,1821 @@
+{
+ "format": "whisper-pipeline/script",
+ "version": 1,
+ "name": "引导剧本",
+ "created": "2026-11-28 23:57",
+ "defaults": {
+  "mode": "az",
+  "az": 90,
+  "dist": null,
+  "el": null,
+  "path": null,
+  "bank": "field_ku100_nf_3d_ext2",
+  "df_eq": 0.0,
+  "attack_ms": 10,
+  "release_ms": 40,
+  "bed": "off",
+  "bed_db": 55,
+  "room_tone": null,
+  "bed_native": false,
+  "level_db": -20,
+  "level_by": "near",
+  "eq": [
+   {
+    "type": "highpass",
+    "f": 90,
+    "g": 0,
+    "q": 0.71,
+    "on": true
+   },
+   {
+    "type": "lowshelf",
+    "f": 200,
+    "g": 1.5,
+    "q": 0.71,
+    "on": true
+   },
+   {
+    "type": "bell",
+    "f": 3500,
+    "g": -1.5,
+    "q": 1,
+    "on": true
+   },
+   {
+    "type": "bell",
+    "f": 7000,
+    "g": -2.5,
+    "q": 2,
+    "on": true
+   },
+   {
+    "type": "highshelf",
+    "f": 10000,
+    "g": -1.5,
+    "q": 0.71,
+    "on": true
+   }
+  ],
+  "eq_on": true,
+  "room": 0.0,
+  "dist_atten": 0.5,
+  "vol": []
+ },
+ "inherit": "once",
+ "bed": {
+  "on": true,
+  "db": 55,
+  "tone": null,
+  "native": false,
+  "seed": 67740827
+ },
+ "sentences": {
+  "s1": {
+   "id": "s1",
+   "file": "data/guide/heikan57_guide/audio/G01_a1v3.wav",
+   "fp": {
+    "size": 351404,
+    "mtime": 1795869659818,
+    "sha": "c13b70dacc94494eb49b66138fc9424619a5a89879b199e9894ea22130e0d12f"
+   },
+   "alts": [],
+   "text": "……鍵、閉めてきました。",
+   "label": "一 閉館",
+   "match": "G01",
+   "start": 0,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": 180.0,
+     "el": 0.0,
+     "dist": 0.9,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 67925150,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.0,
+   "easy": {
+    "spec": {
+     "where": "身后",
+     "height": "平视",
+     "dist": "一臂",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 180.0,
+     "el": 0.0,
+     "dist": 0.9,
+     "path": null
+    }
+   }
+  },
+  "s2": {
+   "id": "s2",
+   "file": "data/guide/heikan57_guide/audio/G02_a1v2.wav",
+   "fp": {
+    "size": 362924,
+    "mtime": 1795869659877,
+    "sha": "86297add21e0b89dd46be619da7b2ca55056aa89897094753280ae95fbd64ad8"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G02_a1v3.wav"
+   ],
+   "text": "もう、誰も来ませんね。",
+   "label": "一 閉館",
+   "match": "G02",
+   "start": 3.04,
+   "gain_db": 0.0,
+   "ov": {
+    "vol": {
+     "vol": []
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "身后 · 平视 · 一臂，走到 右 · 平视 · 一臂（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 180.0,
+        "el": 0.0,
+        "dist": 0.9,
+        "ease": "ease"
+       },
+       {
+        "t": 2.52,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.9,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 2634360100,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.83,
+   "easy": {
+    "spec": {
+     "where": "身后",
+     "height": "平视",
+     "dist": "一臂",
+     "action": "走到",
+     "speed": "慢",
+     "to": {
+      "where": "右",
+      "height": "平视",
+      "dist": "一臂"
+     }
+    },
+    "clip": {
+     "label": "身后 · 平视 · 一臂，走到 右 · 平视 · 一臂（慢）",
+     "keys": [
+      {
+       "at": "start",
+       "az": 180.0,
+       "el": 0.0,
+       "dist": 0.9
+      },
+      {
+       "at": "100.0%",
+       "az": 90.0,
+       "el": 0.0,
+       "dist": 0.9
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "身后 · 平视 · 一臂，走到 右 · 平视 · 一臂（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 180.0,
+        "el": 0.0,
+        "dist": 0.9,
+        "ease": "ease"
+       },
+       {
+        "t": 2.52,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.9,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "s3": {
+   "id": "s3",
+   "file": "data/guide/heikan57_guide/audio/G03_a1n2.wav",
+   "fp": {
+    "size": 506924,
+    "mtime": 1795869659946,
+    "sha": "dd7e5120d78d88e1d92e59557e5f1099787a9b17960146f03160f8cce61353cf"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G03_a2n2.wav"
+   ],
+   "text": "となり、いいですか？",
+   "label": "一 閉館",
+   "match": "G03",
+   "start": 6.36,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 3926005170,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.67,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    }
+   }
+  },
+  "s4": {
+   "id": "s4",
+   "file": "data/guide/heikan57_guide/audio/G04_a1n2.wav",
+   "fp": {
+    "size": 316844,
+    "mtime": 1795869660018,
+    "sha": "d71704d43e255dc3f9750705bdb9e595b4f68ab8a56ba267df2c56862c21537f"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G04_a2n3.wav"
+   ],
+   "text": "静かですね。",
+   "label": "二 隣の席",
+   "match": "G04",
+   "start": 10.88,
+   "gain_db": 0.0,
+   "ov": {
+    "vol": {
+     "vol": [
+      {
+       "t": 0.195,
+       "db": 0.0
+      },
+      {
+       "t": 0.21,
+       "db": -5.0
+      },
+      {
+       "t": 0.47,
+       "db": -5.0
+      },
+      {
+       "t": 0.485,
+       "db": 0.0
+      },
+      {
+       "t": 1.055,
+       "db": 0.0
+      },
+      {
+       "t": 1.07,
+       "db": -4.0
+      },
+      {
+       "t": 1.14,
+       "db": -4.0
+      },
+      {
+       "t": 1.155,
+       "db": 0.0
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 近，轻轻晃（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 1.75,
+        "az": 96.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 2.2,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 1952874513,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.5,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "近",
+     "action": "轻轻晃",
+     "speed": "慢"
+    },
+    "clip": {
+     "label": "右 · 平视 · 近，轻轻晃（慢）",
+     "keys": [
+      {
+       "at": "start",
+       "az": 90.0,
+       "el": 0.0,
+       "dist": 0.6
+      }
+     ],
+     "sway": {
+      "deg": 6,
+      "period": 3.5
+     }
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 近，轻轻晃（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 1.75,
+        "az": 96.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 2.2,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "s5": {
+   "id": "s5",
+   "file": "data/guide/heikan57_guide/audio/G05_a1n3.wav",
+   "fp": {
+    "size": 593324,
+    "mtime": 1795869660111,
+    "sha": "b0277195b553a88f919dc24231da5ec4107edd8d6fb483d730bd7ce6429c61ad"
+   },
+   "alts": [],
+   "text": "五十七は、素数だと思いますか？",
+   "label": "二 隣の席",
+   "match": "G05",
+   "start": 14.28,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    },
+    "vol": {
+     "vol": [
+      {
+       "t": 0.335,
+       "db": 0.0
+      },
+      {
+       "t": 0.35,
+       "db": -4.0
+      },
+      {
+       "t": 0.4,
+       "db": -4.0
+      },
+      {
+       "t": 0.415,
+       "db": 0.0
+      }
+     ]
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 56733831,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.5,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    }
+   }
+  },
+  "s6": {
+   "id": "s6",
+   "file": "data/guide/heikan57_guide/audio/G06_a2n3.wav",
+   "fp": {
+    "size": 564524,
+    "mtime": 1795869660236,
+    "sha": "35a32c292a7eeb0a61254e592622212afcef957af4ba0407e3580340703082f9"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G06_a1n3.wav"
+   ],
+   "text": "ちょっと、待っていてくださいね。",
+   "label": "三 本棚",
+   "match": "G06",
+   "start": 19.9,
+   "gain_db": 0.0,
+   "ov": {
+    "vol": {
+     "vol": [
+      {
+       "t": 0.175,
+       "db": 0.0
+      },
+      {
+       "t": 0.19,
+       "db": -4.0
+      },
+      {
+       "t": 0.24,
+       "db": -4.0
+      },
+      {
+       "t": 0.255,
+       "db": 0.0
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 近，走到 右后 · 上方 · 远（正常）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 2.352,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 2590564669,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.67,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "近",
+     "action": "走到",
+     "speed": "正常",
+     "to": {
+      "where": "右后",
+      "height": "上方",
+      "dist": "远"
+     }
+    },
+    "clip": {
+     "label": "右 · 平视 · 近，走到 右后 · 上方 · 远（正常）",
+     "keys": [
+      {
+       "at": "start",
+       "az": 90.0,
+       "el": 0.0,
+       "dist": 0.6
+      },
+      {
+       "at": "60.0%",
+       "az": 135.0,
+       "el": 40.0,
+       "dist": 1.5
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 近，走到 右后 · 上方 · 远（正常）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 2.352,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "s7": {
+   "id": "s7",
+   "file": "data/guide/heikan57_guide/audio/G07_a2n2.wav",
+   "fp": {
+    "size": 524204,
+    "mtime": 1795869660327,
+    "sha": "ddd5bfba0d4519fc8e7c65a1217e7a912dd0aaa0eab094dad0ff5bbe5aefa69b"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G07_a1n2.wav"
+   ],
+   "text": "たしか、このあたりに……",
+   "label": "三 本棚",
+   "match": "G07",
+   "start": 25.02,
+   "gain_db": 0.0,
+   "ov": {
+    "vol": {
+     "vol": [
+      {
+       "t": 0.355,
+       "db": 0.0
+      },
+      {
+       "t": 0.37,
+       "db": -4.0
+      },
+      {
+       "t": 0.42,
+       "db": -4.0
+      },
+      {
+       "t": 0.435,
+       "db": 0.0
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右后 · 上方 · 远，轻轻晃（正常）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 1.25,
+        "az": 141.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 2.5,
+        "az": 129.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 3.64,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 3983528363,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.0,
+   "easy": {
+    "spec": {
+     "where": "右后",
+     "height": "上方",
+     "dist": "远",
+     "action": "轻轻晃",
+     "speed": "正常"
+    },
+    "clip": {
+     "label": "右后 · 上方 · 远，轻轻晃（正常）",
+     "keys": [
+      {
+       "at": "start",
+       "az": 135.0,
+       "el": 40.0,
+       "dist": 1.5
+      }
+     ],
+     "sway": {
+      "deg": 6,
+      "period": 2.5
+     }
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右后 · 上方 · 远，轻轻晃（正常）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 1.25,
+        "az": 141.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 2.5,
+        "az": 129.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 3.64,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "s8": {
+   "id": "s8",
+   "file": "data/guide/heikan57_guide/audio/G08_a2v1.wav",
+   "fp": {
+    "size": 144044,
+    "mtime": 1795869660382,
+    "sha": "dd629852ee42b3705846bdec6c5c3e19ed69e2355a1eef82ab6fcf2e1e33b7a3"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G08_a1v1.wav"
+   ],
+   "text": "ありました！",
+   "label": "三 本棚",
+   "match": "G08",
+   "start": 29.66,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": 135.0,
+     "el": 40.0,
+     "dist": 1.5,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 2110835770,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.5,
+   "easy": {
+    "spec": {
+     "where": "右后",
+     "height": "上方",
+     "dist": "远",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 135.0,
+     "el": 40.0,
+     "dist": 1.5,
+     "path": null
+    }
+   }
+  },
+  "s9": {
+   "id": "s9",
+   "file": "data/guide/heikan57_guide/audio/G09_a1n1.wav",
+   "fp": {
+    "size": 322604,
+    "mtime": 1795869660412,
+    "sha": "e8b849e47c2f2b2392bf73e5cb82b645c528c17e73e4e4ec94c1ade85749653e"
+   },
+   "alts": [],
+   "text": "お待たせしました。",
+   "label": "三 本棚",
+   "match": "G09",
+   "start": 31.46,
+   "gain_db": 0.0,
+   "ov": {
+    "vol": {
+     "vol": []
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右后 · 上方 · 远，走到 左 · 平视 · 近（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 2.24,
+        "az": 270.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 181927084,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.5,
+   "easy": {
+    "spec": {
+     "where": "右后",
+     "height": "上方",
+     "dist": "远",
+     "action": "走到",
+     "speed": "慢",
+     "to": {
+      "where": "左",
+      "height": "平视",
+      "dist": "近"
+     }
+    },
+    "clip": {
+     "label": "右后 · 上方 · 远，走到 左 · 平视 · 近（慢）",
+     "keys": [
+      {
+       "at": "start",
+       "az": 135.0,
+       "el": 40.0,
+       "dist": 1.5
+      },
+      {
+       "at": "100.0%",
+       "az": -90.0,
+       "el": 0.0,
+       "dist": 0.6
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右后 · 上方 · 远，走到 左 · 平视 · 近（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 135.0,
+        "el": 40.0,
+        "dist": 1.5,
+        "ease": "ease"
+       },
+       {
+        "t": 2.24,
+        "az": 270.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "s10": {
+   "id": "s10",
+   "file": "data/guide/heikan57_guide/audio/G10_a1n3.wav",
+   "fp": {
+    "size": 743084,
+    "mtime": 1795869660526,
+    "sha": "1562ae406366caf3078d1eba81338e4d1feeec858c330585c5424dc7adb7ac77"
+   },
+   "alts": [],
+   "text": "昔、グロタンディークという数学者がいました。",
+   "label": "四 五十七",
+   "match": "G10",
+   "start": 35.2,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": -90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 1779463497,
+    "room": 7
+   },
+   "selected": null,
+   "est": 3.67,
+   "easy": {
+    "spec": {
+     "where": "左",
+     "height": "平视",
+     "dist": "近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": -90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    }
+   }
+  },
+  "s11": {
+   "id": "s11",
+   "file": "data/guide/heikan57_guide/audio/G11_a1n3.wav",
+   "fp": {
+    "size": 915884,
+    "mtime": 1795869660609,
+    "sha": "5b57f462d2b7cf9356f6784cea640d8d00e9b24e42f9803585c77261bd888bbb"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G11_a2n2.wav"
+   ],
+   "text": "具体的な素数を、ひとつ挙げてください、って頼まれて。",
+   "label": "四 五十七",
+   "match": "G11",
+   "start": 40.96,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": -90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    },
+    "vol": {
+     "vol": [
+      {
+       "t": 2.805,
+       "db": 0.0
+      },
+      {
+       "t": 2.82,
+       "db": -4.0
+      },
+      {
+       "t": 2.87,
+       "db": -4.0
+      },
+      {
+       "t": 2.885,
+       "db": 0.0
+      }
+     ]
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 488064479,
+    "room": 7
+   },
+   "selected": null,
+   "est": 4.33,
+   "easy": {
+    "spec": {
+     "where": "左",
+     "height": "平视",
+     "dist": "近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": -90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    }
+   }
+  },
+  "s12": {
+   "id": "s12",
+   "file": "data/guide/heikan57_guide/audio/G12_a2n3.wav",
+   "fp": {
+    "size": 466604,
+    "mtime": 1795869660737,
+    "sha": "4b40710274ff2a6e9374f7b026cc8b9e897f593cb3d8512009350524aad59807"
+   },
+   "alts": [],
+   "text": "……では、五十七で。",
+   "label": "四 五十七",
+   "match": "G12",
+   "start": 48.32,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": -90.0,
+     "el": 0.0,
+     "dist": 0.25,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 2216563813,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.67,
+   "easy": {
+    "spec": {
+     "where": "左",
+     "height": "平视",
+     "dist": "贴耳",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": -90.0,
+     "el": 0.0,
+     "dist": 0.25,
+     "path": null
+    }
+   }
+  },
+  "s13": {
+   "id": "s13",
+   "file": "data/guide/heikan57_guide/audio/G13_a1n1.wav",
+   "fp": {
+    "size": 495404,
+    "mtime": 1795869660753,
+    "sha": "7b17f435abfc957a4d0bba79d34a7b599fa6b10f5c8aae316931312d8224034a"
+   },
+   "alts": [],
+   "text": "紙に、書いてみますね。",
+   "label": "四 五十七",
+   "match": "G13",
+   "start": 52.76,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": -45.0,
+     "el": -35.0,
+     "dist": 0.4,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 4078511347,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.83,
+   "easy": {
+    "spec": {
+     "where": "左前",
+     "height": "下方",
+     "dist": "很近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": -45.0,
+     "el": -35.0,
+     "dist": 0.4,
+     "path": null
+    }
+   }
+  },
+  "s14": {
+   "id": "s14",
+   "file": "data/guide/heikan57_guide/audio/G14_a2n1.wav",
+   "fp": {
+    "size": 869804,
+    "mtime": 1795869660879,
+    "sha": "6efc0b59ee9bbfaf6a352e936ac02dfd0677a2e5dc3417115ee7e5a5acc497db"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G14_a1n2.wav"
+   ],
+   "text": "三かける十九で、五十七。",
+   "label": "四 五十七",
+   "match": "G14",
+   "start": 57.2,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": -45.0,
+     "el": -35.0,
+     "dist": 0.4,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 1836953936,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.0,
+   "easy": {
+    "spec": {
+     "where": "左前",
+     "height": "下方",
+     "dist": "很近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": -45.0,
+     "el": -35.0,
+     "dist": 0.4,
+     "path": null
+    }
+   }
+  },
+  "s15": {
+   "id": "s15",
+   "file": "data/guide/heikan57_guide/audio/G15_a1q1.wav",
+   "fp": {
+    "size": 529964,
+    "mtime": 1795869660927,
+    "sha": "314aed6770b8178fd6c9e2c6c20036d88c9e9e685933b10c32d472dbed6d567e"
+   },
+   "alts": [],
+   "text": "……素数じゃ、ありませんでした。",
+   "label": "四 五十七",
+   "match": "G15",
+   "start": 64.74,
+   "gain_db": 0.0,
+   "ov": {
+    "vol": {
+     "vol": [
+      {
+       "t": 0.855,
+       "db": 0.0
+      },
+      {
+       "t": 0.87,
+       "db": -4.0
+      },
+      {
+       "t": 0.92,
+       "db": -4.0
+      },
+      {
+       "t": 0.935,
+       "db": 0.0
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "左前 · 下方 · 很近，走到 右 · 平视 · 贴耳（正常）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": -45.0,
+        "el": -35.0,
+        "dist": 0.4,
+        "ease": "ease"
+       },
+       {
+        "t": 2.208,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.25,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 444236230,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.67,
+   "easy": {
+    "spec": {
+     "where": "左前",
+     "height": "下方",
+     "dist": "很近",
+     "action": "走到",
+     "speed": "正常",
+     "to": {
+      "where": "右",
+      "height": "平视",
+      "dist": "贴耳"
+     }
+    },
+    "clip": {
+     "label": "左前 · 下方 · 很近，走到 右 · 平视 · 贴耳（正常）",
+     "keys": [
+      {
+       "at": "start",
+       "az": -45.0,
+       "el": -35.0,
+       "dist": 0.4
+      },
+      {
+       "at": "60.0%",
+       "az": 90.0,
+       "el": 0.0,
+       "dist": 0.25
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "左前 · 下方 · 很近，走到 右 · 平视 · 贴耳（正常）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": -45.0,
+        "el": -35.0,
+        "dist": 0.4,
+        "ease": "ease"
+       },
+       {
+        "t": 2.208,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.25,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "s16": {
+   "id": "s16",
+   "file": "data/guide/heikan57_guide/audio/G16_a1q3.wav",
+   "fp": {
+    "size": 576044,
+    "mtime": 1795869661044,
+    "sha": "3691b6669b65818a9a0f0f712674dfa3680d111cd3f2e98e853050dc91247bd2"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G16_a2q2.wav"
+   ],
+   "text": "間違えても、いいんですよ。",
+   "label": "四 五十七",
+   "match": "G16",
+   "start": 69.62,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.25,
+     "path": null
+    },
+    "vol": {
+     "vol": [
+      {
+       "t": 0.435,
+       "db": 0.0
+      },
+      {
+       "t": 0.45,
+       "db": -4.0
+      },
+      {
+       "t": 0.5,
+       "db": -4.0
+      },
+      {
+       "t": 0.515,
+       "db": 0.0
+      }
+     ]
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 2205405308,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.17,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "贴耳",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.25,
+     "path": null
+    }
+   }
+  },
+  "s17": {
+   "id": "s17",
+   "file": "data/guide/heikan57_guide/audio/G17_a1q3.wav",
+   "fp": {
+    "size": 1468844,
+    "mtime": 1795869661131,
+    "sha": "58a253ea1554ba4080a64a33ce5e87d1246126b903f3d9892e2a8cf656f2e8af"
+   },
+   "alts": [
+    "data/guide/heikan57_guide/audio/G17_a1q2.wav"
+   ],
+   "text": "素数を、数えますね。二。三。五。七。",
+   "label": "五 おやすみ",
+   "match": "G17",
+   "start": 75.12,
+   "gain_db": 0.0,
+   "ov": {
+    "vol": {
+     "vol": []
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 很近，绕圈（慢，1 圈）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 2.55,
+        "az": 180.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 5.1,
+        "az": 270.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 7.65,
+        "az": 360.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 10.2,
+        "az": 450.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       }
+      ]
+     }
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 4101300458,
+    "room": 7
+   },
+   "selected": null,
+   "est": 3.0,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "很近",
+     "action": "绕圈",
+     "speed": "慢"
+    },
+    "clip": {
+     "label": "右 · 平视 · 很近，绕圈（慢，1 圈）",
+     "keys": [
+      {
+       "at": "0.0%",
+       "az": 90.0,
+       "ease": "linear",
+       "el": 0.0,
+       "dist": 0.4
+      },
+      {
+       "at": "25.0%",
+       "az": 180.0,
+       "ease": "linear"
+      },
+      {
+       "at": "50.0%",
+       "az": 270.0,
+       "ease": "linear"
+      },
+      {
+       "at": "75.0%",
+       "az": 360.0,
+       "ease": "linear"
+      },
+      {
+       "at": "100.0%",
+       "az": 450.0,
+       "ease": "linear"
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 很近，绕圈（慢，1 圈）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 2.55,
+        "az": 180.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 5.1,
+        "az": 270.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 7.65,
+        "az": 360.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       },
+       {
+        "t": 10.2,
+        "az": 450.0,
+        "el": 0.0,
+        "dist": 0.4,
+        "ease": "linear"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "s18": {
+   "id": "s18",
+   "file": "data/guide/heikan57_guide/audio/G18_a1q1.wav",
+   "fp": {
+    "size": 898604,
+    "mtime": 1795869661247,
+    "sha": "ec5320a17c79283ef1eea76cc81676f5721af175e2c035ddd3adebb634bdffbb"
+   },
+   "alts": [],
+   "text": "……五十七は、数えません。内緒の素数ですから。",
+   "label": "五 おやすみ",
+   "match": "G18",
+   "start": 86.82,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.25,
+     "path": null
+    },
+    "vol": {
+     "vol": [
+      {
+       "t": 0.345,
+       "db": 0.0
+      },
+      {
+       "t": 0.36,
+       "db": -4.0
+      },
+      {
+       "t": 0.41,
+       "db": -4.0
+      },
+      {
+       "t": 0.425,
+       "db": 0.0
+      }
+     ]
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 1691090299,
+    "room": 7
+   },
+   "selected": null,
+   "est": 3.83,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "贴耳",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.25,
+     "path": null
+    }
+   }
+  },
+  "s19": {
+   "id": "s19",
+   "file": "data/guide/heikan57_guide/audio/G19_a1n3.wav",
+   "fp": {
+    "size": 449324,
+    "mtime": 1795869661401,
+    "sha": "eb65c41ae9533f57dcc9ab6e5c3df8bd0648bd0ec93f7b96946d796f374f8ecc"
+   },
+   "alts": [],
+   "text": "今夜は、ここまで。",
+   "label": "五 おやすみ",
+   "match": "G19",
+   "start": 94.56,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 332189165,
+    "room": 7
+   },
+   "selected": null,
+   "est": 1.5,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    }
+   }
+  },
+  "s20": {
+   "id": "s20",
+   "file": "data/guide/heikan57_guide/audio/G20_a1n3.wav",
+   "fp": {
+    "size": 760364,
+    "mtime": 1795869661483,
+    "sha": "d933c7c0bb4b51e03d87ec5bc68593afb7c787f303a0a0fe9a462dd66c9c6d52"
+   },
+   "alts": [],
+   "text": "おやすみなさい。……また、明日。",
+   "label": "五 おやすみ",
+   "match": "G20",
+   "start": 99.68,
+   "gain_db": 0.0,
+   "ov": {
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 近，走到 身后 · 平视 · 远（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 5.28,
+        "az": 180.0,
+        "el": 0.0,
+        "dist": 1.5,
+        "ease": "ease"
+       }
+      ]
+     }
+    },
+    "vol": {
+     "vol": []
+    }
+   },
+   "inherit_pos": null,
+   "seeds": {
+    "bed": 1094526602,
+    "room": 7
+   },
+   "selected": null,
+   "est": 2.67,
+   "easy": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "近",
+     "action": "走到",
+     "speed": "慢",
+     "to": {
+      "where": "身后",
+      "height": "平视",
+      "dist": "远"
+     }
+    },
+    "clip": {
+     "label": "右 · 平视 · 近，走到 身后 · 平视 · 远（慢）",
+     "keys": [
+      {
+       "at": "start",
+       "az": 90.0,
+       "el": 0.0,
+       "dist": 0.6
+      },
+      {
+       "at": "100.0%",
+       "az": 180.0,
+       "el": 0.0,
+       "dist": 1.5
+      }
+     ]
+    },
+    "pos": {
+     "mode": "path",
+     "az": 90,
+     "dist": null,
+     "el": null,
+     "path": {
+      "time": "sec",
+      "label": "右 · 平视 · 近，走到 身后 · 平视 · 远（慢）",
+      "keys": [
+       {
+        "t": 0.0,
+        "az": 90.0,
+        "el": 0.0,
+        "dist": 0.6,
+        "ease": "ease"
+       },
+       {
+        "t": 5.28,
+        "az": 180.0,
+        "el": 0.0,
+        "dist": 1.5,
+        "ease": "ease"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "next_sid": 21,
+ "import_dir": null,
+ "_g": 23
+}

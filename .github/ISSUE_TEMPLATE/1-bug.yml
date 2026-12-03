@@ -1,0 +1,92 @@
+name: 出错了 / Bug
+description: 启动失败、报错，或功能和说明不一致 / Startup failures, errors, or something not working as documented
+title: "[出错] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先看「常见问题」。贴路径或截图前，请把里面的用户名遮掉。
+        Please check the FAQ first. Hide your user name in any paths or screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: 版本 / Version
+      description: 发布包文件夹名，或源码的 commit / Release folder name, or commit hash
+      placeholder: WhisperPipeline-v0.3.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 系统 / OS
+      options:
+        - Windows 11
+        - Windows 10
+        - 其他 / Other
+    validations:
+      required: true
+  - type: dropdown
+    id: launch
+    attributes:
+      label: 启动方式 / How you start it
+      options:
+        - 发布包 start.cmd / Release package (start.cmd)
+        - 源码（uv）/ From source (uv)
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: 在哪里出的问题 / Where it happens
+      multiple: true
+      options:
+        - 启动 / Startup
+        - Lite
+        - Studio
+        - 导入音频或台本 / Importing audio or lines
+        - 对比与拼接 / Compare & Comp
+        - 导出 / Export
+        - 接入 AI（MCP）/ AI (MCP)
+        - 其他 / Other
+    validations:
+      required: true
+  - type: input
+    id: ai_app
+    attributes:
+      label: AI 应用 / AI app
+      description: 问题和接入 AI 有关时填写 / Only if the problem involves an AI app over MCP
+      placeholder: Claude Desktop / Codex / …
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤 / Steps
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 期望和实际 / Expected vs. actual
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: 黑色窗口里的报错 / Console output
+      description: 启动后的黑色窗口里显示的文字 / Text shown in the black console window
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图 / Screenshots
+  - type: checkboxes
+    id: faq
+    attributes:
+      label: 确认 / Check
+      options:
+        - label: 我已看过常见问题 / I have read the FAQ
+          required: true

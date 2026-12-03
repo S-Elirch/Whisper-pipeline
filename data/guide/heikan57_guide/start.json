@@ -1,0 +1,91 @@
+{
+ "note": "引导开始时的状态：G03 距离 = 一臂、G06 动作 = 不动、G08 音量 = 0 dB（其余同 script.json 的成品）",
+ "set": [
+  {
+   "p": [
+    "sentences",
+    "s3",
+    "ov",
+    "pos"
+   ],
+   "v": {
+    "mode": "az",
+    "az": 90.0,
+    "el": 0.0,
+    "dist": 0.9,
+    "path": null
+   }
+  },
+  {
+   "p": [
+    "sentences",
+    "s3",
+    "easy"
+   ],
+   "v": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "一臂",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.9,
+     "path": null
+    }
+   }
+  },
+  {
+   "p": [
+    "sentences",
+    "s6",
+    "ov",
+    "pos"
+   ],
+   "v": {
+    "mode": "az",
+    "az": 90.0,
+    "el": 0.0,
+    "dist": 0.6,
+    "path": null
+   }
+  },
+  {
+   "p": [
+    "sentences",
+    "s6",
+    "easy"
+   ],
+   "v": {
+    "spec": {
+     "where": "右",
+     "height": "平视",
+     "dist": "近",
+     "action": "不动",
+     "speed": "正常"
+    },
+    "clip": null,
+    "pos": {
+     "mode": "az",
+     "az": 90.0,
+     "el": 0.0,
+     "dist": 0.6,
+     "path": null
+    }
+   }
+  },
+  {
+   "p": [
+    "sentences",
+    "s8",
+    "gain_db"
+   ],
+   "v": 0.0
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+说明（本项目补写）：AIR v1.4 压缩包里没有附许可文件。许可依据是 RWTH Aachen IKS 项目页上
+"许可见附带的 MIT 许可文件"的声明：
+https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/aachen-impulse-response-database/
+版权行取自 AIR v1.4 压缩包的 readme.txt；格式参照同一研究所 Wind Noise Database 附带的 LICENSE：
+https://www.iks.rwth-aachen.de/en/research/tools-downloads/databases/wind-noise-database/
+以下正文为标准 MIT 许可文本。
+
+---------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2011 RWTH Aachen University
+         Institute of Communication Systems and Data Processing (IND)
+         http://www.ind.rwth-aachen.de/AIR
+         Marco Jeub, jeub@ind.rwth-aachen.de
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

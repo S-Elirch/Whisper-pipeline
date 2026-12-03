@@ -1,0 +1,78 @@
+name: 听感反馈 / Listening feedback
+description: 方向、远近或移动听起来和设定不一样 / Direction, distance or motion doesn't sound as set
+title: "[听感] "
+labels: [listening]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        每个人的方位感本来就有差异，耳机也会影响听感。这些反馈用来找共同的问题，不一定每条都会改。
+        能用引导剧本（閉館後の五十七）复现的话最好：这样我能听到和你一样的东西。请不要上传未经本人同意的真人声音。
+
+        Localization differs between listeners and headphones. Feedback is used to find common problems; not every report leads to a change.
+        If you can, reproduce it with the guide script so I can hear the same thing. Please don't upload recordings of real people without their consent.
+  - type: input
+    id: headphones
+    attributes:
+      label: 耳机型号 / Headphones
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: 连接方式 / Connection
+      options:
+        - 有线 / Wired
+        - 蓝牙 / Bluetooth
+        - 其他 / Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: spatial
+    attributes:
+      label: 空间音频 / Spatial audio
+      options:
+        - label: 已关闭耳机和系统的空间音频、头部追踪 / Spatial audio and head tracking are off on both the headphones and the OS
+          required: true
+  - type: dropdown
+    id: hrir
+    attributes:
+      label: HRIR 库 / HRIR library
+      options:
+        - KU100（默认 / default）
+        - KEMAR
+    validations:
+      required: true
+  - type: input
+    id: line
+    attributes:
+      label: 哪一句 / Which line
+      placeholder: 引导剧本第 16 句 / Guide script, line 16
+    validations:
+      required: true
+  - type: input
+    id: setting
+    attributes:
+      label: 设定 / Setting
+      description: 方向、距离、动作 / Direction, distance, motion
+      placeholder: 右 · 贴耳 · 不动 / right · at the ear · still
+  - type: textarea
+    id: heard
+    attributes:
+      label: 听到的 / What you hear
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望的 / What you expected
+    validations:
+      required: true
+  - type: dropdown
+    id: experience
+    attributes:
+      label: 平时听双耳录音或 ASMR 吗 / Do you often listen to binaural recordings or ASMR?
+      options:
+        - 经常 / Often
+        - 偶尔 / Sometimes
+        - 很少 / Rarely

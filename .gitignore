@@ -1,0 +1,14 @@
+# Python / 环境
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# 运行时生成的（都在本机，不进仓库）
+out/
+exports/
+media/
+data/scripts/
+data/settings.json
+data/ref/
+data/hrir/*/cache/
